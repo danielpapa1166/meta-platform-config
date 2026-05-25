@@ -25,4 +25,4 @@ do_install:append() {
 
 # SYSTEMD_SERVICE:${PN} = "wpa_supplicant.service"
 SYSTEMD_SERVICE:${PN} += "wpa_supplicant@wlan0.service"
-SYSTEMD_AUTO_ENABLE:${PN} = "enable"
+SYSTEMD_AUTO_ENABLE:${PN} = "disable"
